@@ -1,0 +1,24 @@
+{
+  "version": "1",
+  "description": "Your benchmark — replace document_ids and relevant_chunk_ids with real values from your ingested library.",
+  "cases": [
+    {
+      "id": "demo-001",
+      "question": "What is the main topic of this document?",
+      "document_ids": ["79df23f0-304b-445c-8c3a-b456259dec52"],
+      "relevant_chunk_ids": [],
+      "relevant_document_ids": ["79df23f0-304b-445c-8c3a-b456259dec52"],
+      "reference_answer": "This is a transformers research paper contains high-level overview of the transformer architecture.",
+      "tags": ["smoke"]
+    },
+    {
+      "id": "demo-002",
+      "question": "Explain the key architecture or workflow described in the document.",
+      "document_ids": ["79df23f0-304b-445c-8c3a-b456259dec52"],
+      "relevant_chunk_ids": [],
+      "relevant_document_ids": ["79df23f0-304b-445c-8c3a-b456259dec52"],
+      "reference_answer": "The Transformer uses encoder-decoder stacks with multi-head self-attention and feed-forward layers.",
+      "tags": ["architecture"]
+    }
+  ]
+}

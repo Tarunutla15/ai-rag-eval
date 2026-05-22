@@ -1,0 +1,22 @@
+{
+  "version": "1",
+  "description": "Example benchmark — replace document_ids and relevant_chunk_ids with real values from your ingested library.",
+  "cases": [
+    {
+      "id": "demo-001",
+      "question": "What is the main topic of this document?",
+      "document_ids": ["00000000-0000-4000-8000-000000000001"],
+      "relevant_chunk_ids": [],
+      "relevant_document_ids": ["00000000-0000-4000-8000-000000000001"],
+      "reference_answer": "Replace with the expected answer from your PDF.",
+      "tags": ["smoke"]
+    },
+    {
+      "id": "demo-002",
+      "question": "Explain the key architecture or workflow described in the document.",
+      "document_ids": ["00000000-0000-4000-8000-000000000001"],
+      "relevant_chunk_ids": [],
+      "tags": ["architecture"]
+    }
+  ]
+}

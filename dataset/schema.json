@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RAG evaluation dataset",
+  "type": "object",
+  "required": ["version", "cases"],
+  "properties": {
+    "version": { "type": "string" },
+    "description": { "type": "string" },
+    "cases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "question"],
+        "properties": {
+          "id": { "type": "string" },
+          "question": { "type": "string" },
+          "document_ids": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "Scope retrieval to these ingested document UUIDs"
+          },
+          "relevant_chunk_ids": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "Ground-truth chunk UUIDs for retrieval metrics"
+          },
+          "relevant_document_ids": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "Weaker label: any chunk from these docs counts as relevant"
+          },
+          "chunk_relevance_grades": {
+            "type": "object",
+            "additionalProperties": { "type": "number", "minimum": 0, "maximum": 3 },
+            "description": "Optional graded relevance for nDCG"
+          },
+          "reference_answer": {
+            "type": "string",
+            "description": "Gold answer for generation / semantic checks"
+          },
+          "tags": {
+            "type": "array",
+            "items": { "type": "string" }
+          }
+        }
+      }
+    }
+  }
+}

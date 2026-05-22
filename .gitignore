@@ -1,0 +1,24 @@
+# Generated evaluation reports (JSON output from run_eval.py)
+reports/*.json
+!reports/.gitkeep
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local-only datasets (keep example.json / schema in git)
+dataset/*.local.json
+dataset/private/
+dataset/**/secrets*.json
+
+# Optional: uncomment to keep personal benchmarks out of git
+# dataset/my_benchmark.json
+
+# Test / tool caches under eval
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs from eval runs
+*.log
